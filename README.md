@@ -3,8 +3,9 @@
 # Let Them Drop: Scalable and Efficient Secure Federated Learning Solutions Agnostic to Client Stragglers
 ![Inria](https://img.shields.io/badge/-INRIA-red) 
 ![Eurecom](https://img.shields.io/badge/-EURECOM-blue) <br> 
-[![Conference](https://img.shields.io/badge/ARES-2024-red)](https://www.ares-conference.eu/)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+[![Conference](https://img.shields.io/badge/ARES-2024-red)](https://doi.org/10.1145/3664476.3664488)
+[![ePrint](https://img.shields.io/badge/IACR%20ePrint-2024%2F942-blue)](https://eprint.iacr.org/2024/942)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 <br>
 ![Image Results](github_images/logo.png)
 </div>
